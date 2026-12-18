@@ -1,0 +1,17 @@
+body{
+
+background-color: green ;
+text-align: center;
+}
+img{
+    width:150px;
+    height: 300px;
+}
+a{
+    padding: 9px 8px;
+    color: aqua;
+    background-color: crimson;
+}
+a:hover{
+    background-color: blue;
+}
